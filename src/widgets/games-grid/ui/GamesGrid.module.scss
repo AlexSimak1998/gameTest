@@ -1,0 +1,44 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  min-height: 0;
+}
+
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  @include custom-scrollbar;
+}
+
+.headerGrid {
+  display: flex;
+  padding: 5px 0;
+  gap: 10px;
+  height: 40px;
+  align-items: center;
+}
+.logo {
+  color: $color-icon;
+  height: 30px;
+  width: 30px;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.sentinel {
+  @include flex-center;
+  padding: 24px 0;
+}
+
+.empty {
+  padding: 40px 0;
+  text-align: center;
+}

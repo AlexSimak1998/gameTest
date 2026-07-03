@@ -1,0 +1,12 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 150px;
+}
+
+.image {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}

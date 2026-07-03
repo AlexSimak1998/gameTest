@@ -1,0 +1,50 @@
+.root {
+  margin: 0;
+  font-family: $font-family;
+  line-height: 1; 
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.body {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.caption {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.primary {
+  color: $color-text;
+}
+
+.muted {
+  color: $color-text-muted;
+}
+
+.accent {
+  color: $color-accent;
+}
+
+.inverse {
+  color: $color-accent-text;
+}
+
+.truncate {
+  @include text-ellipsis;
+}

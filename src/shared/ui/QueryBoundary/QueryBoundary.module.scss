@@ -1,0 +1,8 @@
+.state {
+  @include flex-center;
+  flex: 1;
+  min-height: 0;
+  flex-direction: column;
+  gap: 16px;
+  padding: 80px 0;
+}
