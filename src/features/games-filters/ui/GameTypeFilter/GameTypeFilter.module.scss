@@ -3,9 +3,16 @@
   gap: 10px;
   align-items: center;
   @include card;
-  padding:  20px;
+  padding: 0 20px;
 }
 
 .select {
   width: 200px;
+  margin: 20px 0;
+}
+.label {
+  display: flex;
+  align-items: start;
+  height: 30px;
+  margin: 30px 0 20px;
 }

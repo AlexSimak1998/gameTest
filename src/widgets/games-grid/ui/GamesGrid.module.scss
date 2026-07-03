@@ -15,7 +15,6 @@
 
 .headerGrid {
   display: flex;
-  padding: 5px 0;
   gap: 10px;
   height: 40px;
   align-items: center;
@@ -26,10 +25,9 @@
   width: 30px;
 }
 
-
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(191px, 1fr));
   gap: 20px;
 }
 

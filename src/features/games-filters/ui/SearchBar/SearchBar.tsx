@@ -25,7 +25,9 @@ export const SearchBar = () => {
         dispatch(searchChanged(value));
       }}
     >
-      <Typography variant="label">Search</Typography>
+      <Typography className={styles.label} variant="label">
+        Search
+      </Typography>
       <div className={styles.row}>
         <SearchInput
           placeholder="Search"

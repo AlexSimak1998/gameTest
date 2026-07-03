@@ -1,10 +1,10 @@
 .wrapper {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 5px;
   width: 100%;
   min-width: 0;
-  padding: 9px 20px;
+  padding: 9px 20px 10px;
   @include card;
 }
 
@@ -12,4 +12,8 @@
   display: flex;
   align-items: flex-end;
   gap: 10px;
+}
+
+.label {
+  height: 16px;
 }
